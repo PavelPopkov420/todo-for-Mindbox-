@@ -1,0 +1,49 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: white;
+  border-top: 1px solid #e6e6e6;
+  font-size: 14px;
+  color: #777;
+}
+
+.count {
+  font-weight: 300;
+}
+
+.filters {
+  display: flex;
+  gap: 4px;
+}
+
+.filterButton {
+  padding: 3px 7px;
+  border: 1px solid transparent;
+  background: none;
+  border-radius: 3px;
+  color: #777;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    border-color: rgba(175, 47, 47, 0.1);
+  }
+
+  &.active {
+    border-color: rgba(175, 47, 47, 0.2);
+  }
+}
+
+.clearButton {
+  background: none;
+  border: none;
+  color: #777;
+  cursor: pointer;
+  font-size: 14px;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
